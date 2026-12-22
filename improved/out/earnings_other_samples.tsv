@@ -1,0 +1,31 @@
+sample	decile	year	estimate	se	n	majors
+worked 50 weeks or more (default)	10	2018	-0.01776	0.03554	100197	2327
+worked 50 weeks or more (default)	10	2019	0.03781	0.03374	100197	2327
+worked 50 weeks or more (default)	10	2020	0.05878	0.02807	100197	2327
+worked 50 weeks or more (default)	10	2021	0.04716	0.03681	100197	2327
+worked 50 weeks or more (default)	10	2023	-0.02409	0.02822	100197	2327
+worked 50 weeks or more (default)	10	2024	0.07289	0.03636	100197	2327
+worked 40 weeks or more	10	2018	-0.01614	0.03365	115946	2513
+worked 40 weeks or more	10	2019	0.01791	0.03471	115946	2513
+worked 40 weeks or more	10	2020	0.06090	0.02653	115946	2513
+worked 40 weeks or more	10	2021	0.03619	0.04321	115946	2513
+worked 40 weeks or more	10	2023	-0.01450	0.02619	115946	2513
+worked 40 weeks or more	10	2024	0.06269	0.04045	115946	2513
+any weeks	10	2018	0.00240	0.05224	153184	2809
+any weeks	10	2019	0.01329	0.03433	153184	2809
+any weeks	10	2020	0.06812	0.03710	153184	2809
+any weeks	10	2021	0.02934	0.03252	153184	2809
+any weeks	10	2023	-0.03035	0.03492	153184	2809
+any weeks	10	2024	0.04289	0.04476	153184	2809
+50 weeks or more and 35 hours or more	10	2018	-0.04362	0.03060	79446	2117
+50 weeks or more and 35 hours or more	10	2019	-0.00051	0.04162	79446	2117
+50 weeks or more and 35 hours or more	10	2020	-0.00967	0.02556	79446	2117
+50 weeks or more and 35 hours or more	10	2021	0.03592	0.01968	79446	2117
+50 weeks or more and 35 hours or more	10	2023	-0.05432	0.01807	79446	2117
+50 weeks or more and 35 hours or more	10	2024	0.02945	0.03317	79446	2117
+default, without Computer Science	10	2018	-0.04837	0.04445	96199	2261
+default, without Computer Science	10	2019	0.00764	0.02867	96199	2261
+default, without Computer Science	10	2020	0.05873	0.03647	96199	2261
+default, without Computer Science	10	2021	0.01869	0.04277	96199	2261
+default, without Computer Science	10	2023	-0.01635	0.04129	96199	2261
+default, without Computer Science	10	2024	0.02103	0.03003	96199	2261

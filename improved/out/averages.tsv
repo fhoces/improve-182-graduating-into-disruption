@@ -1,0 +1,8 @@
+average	n_coefficients	weighted	simple	printed	pdf_page	check
+employment, 1 quarter, decile 10	7	-0.04803	-0.05128	-0.048	39	passed
+earnings, 2 quarters, decile 10	6	-0.1255	-0.11954	-0.126	39	passed
+employment, 4 quarters, decile 10	7	-0.04176	-0.03699	-0.042	27	passed
+employment, 4 quarters, deciles 7 and 8	14	-0.01383	-0.0153	-0.014	27	passed
+employment, 8 quarters, decile 10	7	-0.02009	-0.02347	-0.02	27	passed
+earnings, 4 quarters, decile 10	6	-0.08065	-0.06898	-0.081	29	passed
+earnings, 8 quarters, decile 10	6	-0.03282	-0.03521	-0.033	29	passed

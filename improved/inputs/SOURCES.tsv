@@ -1,0 +1,9 @@
+file	address	fetched	sha256
+acs/pums_2022_5yr.zip	https://www2.census.gov/programs-surveys/acs/data/pums/2022/5-Year/csv_pus.zip	2026-12-22	91a24057d92da2d5a304886c5f05ba6f5a4dee3467a7f4df7cd13d5a7a3264b0
+acs/pums_2023_1yr.zip	https://www2.census.gov/programs-surveys/acs/data/pums/2023/1-Year/csv_pus.zip	2026-12-22	98b6ecb14b4830d1f2b54c265a5bd997828415c2dab14e17369c40e98b78d9d4
+acs/pums_2024_1yr.zip	https://www2.census.gov/programs-surveys/acs/data/pums/2024/1-Year/csv_pus.zip	2026-12-22	afdc6d90c6e2f0bab365ed32d95ba4c4d8ac651162f46ac7861295b2dc469894
+acs/dict_2022_5yr.csv	https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2018-2022.csv	2026-12-22	fa07ceccb9401a6a8bb310f85b100f7005f09aa86b89d6ceb6385cfd39579741
+acs/dict_2024.csv	https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.csv	2026-12-22	cd562a3719c6cdf79736bd9cfbacf8c20e650d641c62abd7e67fd131da036e18
+public/2018-occupation-code-list-and-crosswalk.xlsx	https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/2018-occupation-code-list-and-crosswalk.xlsx	2026-12-11, same on 2026-12-22	fca2818d691c32777a4cd733a9ab77c8c5bd47adcacd7ac3aa149bebd45b5f7f
+public/occ_level.csv	https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/occ_level.csv	2026-12-11, same on 2026-12-22	40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb
+authors/orrcody-pseo_ai-main.zip	https://github.com/orrcody/pseo_ai/archive/0631aea017d3a51673b051e68face3a45867752a.zip	2026-12-22	a02efcbd1760fb599c55c471f584ceb6892fcbffd196804d8a1684505edbb96b

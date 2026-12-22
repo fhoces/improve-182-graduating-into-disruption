@@ -1,0 +1,5 @@
+single majors: 142; correlation 0.9950; median gap 0.0033; largest gap 0.0353: passed
+double majors: 9; median gap 0.0039; largest gap 0.0145
+majors in the same group (1 to 6, 7, 8, 9, 10): 133 of 151: failed (90 percent asked)
+decile 10: 14 of the authors' 17 listed majors; 1 of ours not theirs
+the cut rule alone, on the authors' exposure and counts: 147 of 151

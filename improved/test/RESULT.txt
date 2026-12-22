@@ -1,0 +1,5 @@
+the script finishes: passed
+planted employment effect inside its interval: passed
+planted earnings effect inside its interval: passed
+estimates equal those of the regression with every dummy and every year on one weight scale: passed
+clustered errors equal, apart from the G/(G-1) factor: passed

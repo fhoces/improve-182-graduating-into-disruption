@@ -1,0 +1,9 @@
+outcome	decile	quarters	from_group_means	published_regression	corr_all_quarters
+employment	7	7	-0.02467	-0.01638	0.56729
+employment	8	7	-0.01806	-0.01516	0.27327
+employment	9	7	-0.01406	-0.02787	0.28119
+employment	10	7	-0.05250	-0.04803	0.79821
+earnings	7	6	-0.00763	-0.02985	0.62621
+earnings	8	6	-0.01483	-0.03380	0.49013
+earnings	9	6	-0.01357	-0.02614	0.55309
+earnings	10	6	-0.08871	-0.12592	0.53923

@@ -1,0 +1,57 @@
+CHECKS OF THE BUILT CHAIN AGAINST THE PAPER, 2026-12-22
+Pages are PDF pages of CES-WP-26-56. The deciles and the regression code were frozen before any outcome was computed
+(checksums in out/frozen_before_outcomes.txt). One error was corrected after that, in the second check: see H. Percentage points for employment, log points for earnings.
+
+A. Averages from the published coefficients (out/averages.tsv)
+1  employment, 1 quarter, decile 10            -4.80 vs -4.8 (p. 39)      passed
+2  earnings, 2 quarters, decile 10             -12.55 vs -12.6 (p. 39)    passed (at the edge of rounding)
+3  employment, 4 quarters, decile 10           -4.18 vs -4.2 (p. 27)      passed
+4  employment, 4 quarters, deciles 7 and 8     -1.38 vs -1.4 (p. 27)      passed
+5  employment, 8 quarters, decile 10           -2.01 vs -2.0 (p. 27)      passed
+6  earnings, 4 quarters, decile 10             -8.07 vs -8.1 (p. 29)      passed
+7  earnings, 8 quarters, decile 10             -3.28 vs -3.3 (p. 29)      passed
+
+B. Survey sample (out/acs_counts.tsv)
+8  persons by year, 2018 to 2024               equal in all seven years to the authors' file    passed
+
+C. Exposure and deciles (out/exposure_check.txt)
+9  exposure of 142 single majors               correlation 0.995, median gap 0.0033             passed
+10 majors in the same group                    133 of 151 (88 percent; 90 asked)                failed
+11 decile 10                                   14 of the authors' 17 listed majors, plus Accounting
+
+D. Group means the Census Bureau disclosed, a diagnostic (out/group_means_summary.tsv)
+12 employment, decile 10, from 2024            -5.25 vs -4.80 from the authors' regression      failed (9 percent off)
+13 earnings, decile 10, from 2024              -8.87 vs -12.59 from the authors' regression     failed
+
+E. MAIN OUTPUT, stand-in data, 2024 against 2022 (out/event_study.tsv)
+14 employment, decile 10                       -3.86 (standard error 1.55) vs -4.8              failed
+   Rule: the printed digit, or within 4 percent. Same direction, 20 percent smaller; the 95 percent interval,
+   -6.9 to -0.8, holds the published number. All variants: -2.8 to -4.1. The same regression gives -3.5 for 2019.
+15 earnings, decile 10                         +7.3 (standard error 3.6) vs -12.6               failed, opposite direction
+   All variants: +4.8 to +7.4. Other samples of earners: +2.1 to +7.3 (out/earnings_other_samples.tsv).
+   The survey does not measure the paper's outcome here (first full-quarter pay after graduation). Not a test of the paper's result.
+   VERDICT: the chain runs and the main output misses.
+
+F. Tests on made-up files (test/RESULT.txt): 5 of 5 passed. A first version of the test file failed three of them: it had
+   too few majors and a dummy too many in each state for the comparison regression. The test was changed, the code was not.
+G. A second run of the whole chain gave every output file byte for byte, before and after the correction.
+
+H. SECOND CHECK, 2026-12-22, by another agent
+16 Inputs                                      checksums equal                                  passed
+17 The build as handed over, run again from the raw files: every output file and the extract the same    passed
+18 Survey weights                              ERROR FOUND AND CORRECTED. The weights of the five-year file add up to about 2.4 million
+   young graduates a year, those of the one-year files to about 13 million. The reference year 2022 counted a fifth of 2024. The weights
+   of 2018 to 2022 are now multiplied by 5. Employment moves from -3.65 to -3.86; earnings stay at +7.29. The new test fails on the old code.
+19 The same with the Census Bureau's one-year file for 2022 (same persons, its own weights): -4.0 and +6.8. Both still miss.
+20 The authors' own figures from this survey (out/authors_survey_figures.tsv; PDF pp. 43, 79), by their deciles:
+   in graduate school, decile 10, 2024         17.86 vs 17.86 percent                           equal
+   in graduate school, decile 10, 2022         16.62 vs 16.20 (16.15 with the one-year file)    close
+   self-employed, decile 10, 2022 and 2024     0.94 and 1.40 vs 1.01 and 1.49                   close
+   median income of wage earners, decile 10 against 1 to 6, 2022 to 2024:   +0.8 vs +5.8 log points    not matched, not negative in either
+21 Field codes: the same in all years but for Veterinary Medicine and Data Science, new in 2023. No code of decile 10 changed.
+22 Inflation: nominal dollars and constant dollars (ADJINC) give the same coefficients, as they must with state-by-year effects.   passed
+23 Zeros: none of the 100,197 wage workers with 50 weeks or more reports zero pay. None dropped by the logarithm.                 passed
+24 Imputed answers left out: employment -3.9, earnings +5.4. The signs do not come from the survey's imputation.
+25 Without Computer Science majors, 35 percent of the persons in decile 10: employment -4.8 (standard error 2.3), earnings +2.1 (3.0).
+   (19, 22, 24 and the employment figure of 25 were run once with short scripts that are not in the code folder.)
+26 Reference year and standard errors: 2022 and clusters by major, as in the paper (PDF pp. 15, 18). The tests confirm both.

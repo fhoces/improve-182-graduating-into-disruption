@@ -1,0 +1,8 @@
+# inputs, and result files that repeat values of the authors (run_all.sh writes them again)
+inputs/*
+!inputs/SOURCES.tsv
+out/exposure.tsv
+out/group_means.tsv
+__pycache__/
+*.pdf
+*.zip

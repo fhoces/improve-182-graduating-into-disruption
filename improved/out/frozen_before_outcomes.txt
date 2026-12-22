@@ -1,0 +1,4 @@
+c3e02aba628e84b7e7e893992c122065c82711ef61c4865e7acccb1e69ecc640  out/exposure.tsv
+89a440e48d9310fed2a605a198fbf2428967d59ec587439a2cc64d0db88e21b4  code/05_event_study.py
+Tue Dec 22 00:26:34 PST 2026
+Changed after outcomes were computed (second check, 2026-12-22): code/05_event_study.py, weights of 2018 to 2022 multiplied by 5, and earnings on other samples added. out/exposure.tsv unchanged.

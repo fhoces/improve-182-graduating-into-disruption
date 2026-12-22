@@ -1,0 +1,9 @@
+unrated_occupations	persons	double_majors	majors	corr	median_abs_gap	max_abs_gap	mean_gap
+none	any	own	142	0.98656	0.00495	0.05443	-0.00273
+none	any	both	142	0.99498	0.00335	0.03530	0.00044
+none	employed	own	142	0.98033	0.00560	0.09169	0.00404
+none	employed	both	142	0.99247	0.00626	0.04442	0.00737
+minor	any	own	142	0.98719	0.00492	0.05443	-0.00148
+minor	any	both	142	0.99542	0.00383	0.03568	0.00183
+minor	employed	own	142	0.98088	0.00636	0.09169	0.00521
+minor	employed	both	142	0.99274	0.00778	0.04442	0.00865
