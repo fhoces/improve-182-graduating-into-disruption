@@ -5,8 +5,8 @@
 | Study | Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors |
 | Authors | Cody Orr, Lee C. Tucker and Lawrence Warren, 2026 |
 | Version used | Census Bureau working paper CES-26-56, September 2026, https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html |
-| Census score before | 4 of 7: data private; code not published |
-| Census score after | 5 of 7: the whole chain runs from public data and the main number misses; marks "our code" and "stand-in data" |
+| Census score before | 3 of 6: data private; code not published |
+| Census score after | 4 of 6: the whole chain runs from public data and the main number misses; marks "our code" and "stand-in data" |
 | Date | 22 December 2026 |
 | Done by | Claude Opus 5.6 (searches, plan, code and checks; a second check by another agent on the same model), under the census project's improvement protocol |
 | Cost | 5.13 dollars at API list prices: 3.03 for the searches, plan, code and checks and 2.10 for the second check, both of 22 December |
@@ -15,7 +15,7 @@
 The paper's graduate records are confidential and its code is not published. This work adds code, written from the paper, that
 runs from public data to the main result, with the American Community Survey standing in for the graduate records. It gives a
 fall in employment of 3.9 percentage points for the most AI-exposed majors, against the published 4.8, so the study moves
-from 4 to 5 of 7. The survey cannot measure the paper's other main result, pay in the first job after graduation.
+from 3 to 4 of 6. The survey cannot measure the paper's other main result, pay in the first job after graduation.
 
 ## 2. What the authors published
 - **GitHub**, https://github.com/orrcody/pseo_ai, last changed on 17 September 2026: 13 workbooks of results cleared by the
