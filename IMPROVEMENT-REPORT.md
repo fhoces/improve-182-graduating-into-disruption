@@ -118,3 +118,7 @@ The download script was not run as a whole. The files were fetched one by one fr
 - `test/`: the test and its result.
 - `out/`: results, checks and choices. Two result files that repeat the authors' values are not kept; `run_all.sh` writes them again (see `../README.md`).
 - `inputs/SOURCES.tsv`: addresses and checksums of the inputs.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
